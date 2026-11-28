@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PaperTrail · 科研文献工作台</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+  <script src="/static/research-ui.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="/">P<span class="brand-dot">·</span> PaperTrail</a><span class="header-label">科研文献工作台</span><div class="header-right"><span id="status" class="badge">连接中</span><button id="access" class="quiet">访问令牌</button></div></header>
+  <main>
+    <aside>
+      <div class="section-heading"><h2>文献库</h2><span id="paper-count">0 篇</span></div>
+      <label class="upload-zone" for="upload"><span class="upload-icon">＋</span><strong>导入研究文献</strong><span>PDF / TXT / Markdown · 单文件 20 MB</span><input id="upload" type="file" accept=".pdf,.txt,.md" multiple hidden></label>
+      <div class="library-actions"><button id="demo" class="quiet">载入示例文献</button><button id="rebuild" class="quiet">重建索引</button></div>
+      <button id="trash" class="quiet">已删除文献</button>
+      <div id="job-status" role="status" class="small"></div>
+      <p class="selection-hint">勾选文献限定检索范围；对比需选择 2–5 篇。</p>
+      <div id="papers" class="paper-list"></div>
+      <details class="sidebar-section" open><summary>调研报告</summary><button id="refresh-reports" class="quiet" type="button">刷新列表</button><div id="reports-list"></div></details>
+      <details class="sidebar-section"><summary>后台任务</summary><div id="runs-list"></div></details>
+      <div class="sidebar-bottom"><span class="eyebrow">你的研究，你的证据</span><p>每条引用都能回到原文。<br>支持中文与英文文献检索。</p><a href="/docs" id="docs-link" target="_blank" rel="noopener">API 文档 ↗</a></div>
+    </aside>
+    <section class="workspace">
+      <div id="mode-notice" class="notice"></div>
+      <div class="conversation-heading"><div><span class="eyebrow">RESEARCH ASSISTANT</span><h1>让问题回到证据。</h1></div><button id="new-session" class="quiet">＋ 新会话</button></div>
+      <div id="welcome" class="welcome"><div class="welcome-mark">↗</div><h2>从一篇论文，开始探索。</h2><p>导入文献，提出问题，追溯每一个结论的来源。</p><div class="suggestions"><button data-question="检索增强生成如何利用外部知识？">理解研究方法 <span>↗</span></button><button data-question="对比所选论文的检索方法、实验和局限。" data-mode="compare">比较两篇文献 <span>↗</span></button><button data-question="检索与检索增强生成相关的原文片段。" data-mode="search">定位原文证据 <span>↗</span></button></div></div>
+      <div id="messages" aria-live="polite"></div>
+      <form id="chat-form" class="composer"><label for="question" class="sr-only">研究问题</label><textarea id="question" rows="3" maxlength="2000" placeholder="提出研究目标，例如：比较所选方法的数据要求、适用条件与复现成本。" required></textarea><div class="composer-toolbar"><select id="mode" aria-label="任务类型"><option value="auto">自动选择任务</option><option value="qa">快速问答</option><option value="search">文献检索</option><option value="compare">文献对比报告</option><option value="research">技术调研报告</option></select><span id="selected-count">全部文献</span><button id="cancel-run" type="button" class="quiet" hidden>取消任务</button><button id="send" type="submit" class="primary">开始研究 <span>↑</span></button></div>
+      <details class="budget-settings"><summary>调研预算</summary><div><label>工具次数 <input id="budget-tools" type="number" min="1" max="60" value="24"></label><label>模型调用 <input id="budget-models" type="number" min="0" max="12" value="6"></label><label>执行秒数 <input id="budget-seconds" type="number" min="5" max="900" value="300"></label></div><p class="small">设模型调用为 0 可仅收集原文；预算不足时交付已有证据与待解决问题。</p></details></form>
+      <p class="footer-note">回答需结合原文核验。引用编号校验不等同于事实正确性验证。</p>
+    </section>
+  </main>
+  <dialog id="token-dialog"><form method="dialog"><h2>访问令牌</h2><p>服务器设置了 APP_ACCESS_TOKEN 时填写。令牌仅保存在当前浏览器会话中。</p><input id="token-input" type="password" autocomplete="off" placeholder="输入访问令牌"><div class="dialog-actions"><button value="cancel" class="quiet">取消</button><button id="save-token" value="save" class="primary">保存并连接</button></div></form></dialog>
+  <div id="toast" role="alert" hidden></div>
+  <dialog id="trash-dialog"><h2>已删除文献</h2><p>已从检索范围移除，原文件和历史引用保留，可随时恢复。</p><div id="trash-list"></div><form method="dialog" class="dialog-actions"><button class="quiet">关闭</button></form></dialog>
+  <dialog id="versions-dialog"><h2>文献版本</h2><div id="versions-list"></div><form method="dialog" class="dialog-actions"><button class="quiet">关闭</button></form></dialog>
+  <dialog id="edit-claim-dialog"><form id="edit-claim-form"><h2>修改结论</h2><p>修改后将标为待核验；原报告来源仍保留。来源更新时请重新调研。</p><textarea id="edit-claim-text" maxlength="1500" rows="7" required></textarea><div class="dialog-actions"><button id="cancel-edit" type="button" class="quiet">取消</button><button class="primary" type="submit">保存</button></div></form></dialog>
+</body>
+</html>

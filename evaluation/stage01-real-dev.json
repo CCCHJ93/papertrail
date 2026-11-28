@@ -1,0 +1,366 @@
+[
+  {
+    "id": "real-01",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "MF-GIA 如何生成领域表示？",
+    "mode": "qa",
+    "paper_titles": [
+      "MF-GIA"
+    ],
+    "gold": [
+      {
+        "title": "MF-GIA",
+        "page": 5
+      }
+    ],
+    "annotation_hint": "gradient fingerprint"
+  },
+  {
+    "id": "real-02",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "MF-GIA 的 Domain Embedder 如何工作？",
+    "mode": "qa",
+    "paper_titles": [
+      "MF-GIA"
+    ],
+    "gold": [
+      {
+        "title": "MF-GIA",
+        "page": 4
+      }
+    ],
+    "annotation_hint": "DOMAIN EMBEDDER"
+  },
+  {
+    "id": "real-03",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "MF-GIA 如何进行 feature alignment？",
+    "mode": "qa",
+    "paper_titles": [
+      "MF-GIA"
+    ],
+    "gold": [
+      {
+        "title": "MF-GIA",
+        "page": 6
+      }
+    ],
+    "annotation_hint": "FEATURE ALIGNMENT"
+  },
+  {
+    "id": "real-04",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "MF-GIA 如何进行 label alignment？",
+    "mode": "qa",
+    "paper_titles": [
+      "MF-GIA"
+    ],
+    "gold": [
+      {
+        "title": "MF-GIA",
+        "page": 6
+      }
+    ],
+    "annotation_hint": "LABEL ALIGNMENT"
+  },
+  {
+    "id": "real-05",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "MF-GIA 的 episodic pretraining 是什么？",
+    "mode": "qa",
+    "paper_titles": [
+      "MF-GIA"
+    ],
+    "gold": [
+      {
+        "title": "MF-GIA",
+        "page": 7
+      }
+    ],
+    "annotation_hint": "EPISODIC PRETRAINING"
+  },
+  {
+    "id": "real-06",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "MF-GIA 的 future directions 包括哪些内容？",
+    "mode": "qa",
+    "paper_titles": [
+      "MF-GIA"
+    ],
+    "gold": [
+      {
+        "title": "MF-GIA",
+        "page": 10
+      }
+    ],
+    "annotation_hint": "Future Directions"
+  },
+  {
+    "id": "real-07",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "SAMGPT 提出了什么方法？",
+    "mode": "qa",
+    "paper_titles": [
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation"
+    ],
+    "gold": [
+      {
+        "title": "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+        "page": 1
+      }
+    ],
+    "annotation_hint": "structure tokens"
+  },
+  {
+    "id": "real-08",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "SAMGPT 跨域适配中的 dual prompts 是什么？",
+    "mode": "qa",
+    "paper_titles": [
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation"
+    ],
+    "gold": [
+      {
+        "title": "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+        "page": 5
+      }
+    ],
+    "annotation_hint": "dual prompts"
+  },
+  {
+    "id": "real-09",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "SAMGPT 的 overall framework 是什么？",
+    "mode": "qa",
+    "paper_titles": [
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation"
+    ],
+    "gold": [
+      {
+        "title": "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+        "page": 4
+      }
+    ],
+    "annotation_hint": "Overall Framework"
+  },
+  {
+    "id": "real-10",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "SAMGPT 使用什么评价指标？",
+    "mode": "qa",
+    "paper_titles": [
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation"
+    ],
+    "gold": [
+      {
+        "title": "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+        "page": 6
+      }
+    ],
+    "annotation_hint": "accuracy as the evaluation metric"
+  },
+  {
+    "id": "real-11",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "SAMGPT 的 one-shot node classification 结果表在哪里？",
+    "mode": "qa",
+    "paper_titles": [
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation"
+    ],
+    "gold": [
+      {
+        "title": "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+        "page": 7
+      }
+    ],
+    "annotation_hint": "Table 2"
+  },
+  {
+    "id": "real-12",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "SAMGPT 如何做 ablation studies？",
+    "mode": "qa",
+    "paper_titles": [
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation"
+    ],
+    "gold": [
+      {
+        "title": "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+        "page": 8
+      }
+    ],
+    "annotation_hint": "Table 5"
+  },
+  {
+    "id": "real-13",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "One for All 如何用文本统一图数据？",
+    "mode": "qa",
+    "paper_titles": [
+      "oneforall"
+    ],
+    "gold": [
+      {
+        "title": "oneforall",
+        "page": 1
+      }
+    ],
+    "annotation_hint": "text-attributed graphs"
+  },
+  {
+    "id": "real-14",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "One for All 的 nodes-of-interest 是什么？",
+    "mode": "qa",
+    "paper_titles": [
+      "oneforall"
+    ],
+    "gold": [
+      {
+        "title": "oneforall",
+        "page": 4
+      }
+    ],
+    "annotation_hint": "Nodes-of-Interest"
+  },
+  {
+    "id": "real-15",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "OFA 的 graph prompting paradigm 如何工作？",
+    "mode": "qa",
+    "paper_titles": [
+      "oneforall"
+    ],
+    "gold": [
+      {
+        "title": "oneforall",
+        "page": 5
+      }
+    ],
+    "annotation_hint": "GRAPH PROMPTING"
+  },
+  {
+    "id": "real-16",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "OFA 收集了哪些数据集？",
+    "mode": "qa",
+    "paper_titles": [
+      "oneforall"
+    ],
+    "gold": [
+      {
+        "title": "oneforall",
+        "page": 3
+      }
+    ],
+    "annotation_hint": "Table 1"
+  },
+  {
+    "id": "real-17",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "OFA 有哪些局限和未来工作？",
+    "mode": "qa",
+    "paper_titles": [
+      "oneforall"
+    ],
+    "gold": [
+      {
+        "title": "oneforall",
+        "page": 9
+      }
+    ],
+    "annotation_hint": "LIMITATIONS"
+  },
+  {
+    "id": "real-18",
+    "split": "dev",
+    "annotation": "source heading/phrase inspected; not answer gold",
+    "question": "OFA 如何处理 few-shot and zero-shot learning？",
+    "mode": "qa",
+    "paper_titles": [
+      "oneforall"
+    ],
+    "gold": [
+      {
+        "title": "oneforall",
+        "page": 9
+      }
+    ],
+    "annotation_hint": "FEW-SHOT AND ZERO-SHOT"
+  },
+  {
+    "id": "compare-mf-sam",
+    "split": "dev",
+    "question": "对比这几篇文献的方法",
+    "mode": "compare",
+    "paper_titles": [
+      "MF-GIA",
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation"
+    ],
+    "gold": [
+      {
+        "title": "MF-GIA",
+        "page": 4
+      },
+      {
+        "title": "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "compare-3",
+    "split": "dev",
+    "question": "对比三篇论文的跨域对齐方法",
+    "mode": "compare",
+    "paper_titles": [
+      "MF-GIA",
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+      "oneforall"
+    ],
+    "gold": [
+      {
+        "title": "MF-GIA",
+        "page": 4
+      },
+      {
+        "title": "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation",
+        "page": 4
+      },
+      {
+        "title": "oneforall",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "no-evidence",
+    "split": "dev",
+    "question": "这些方法在月球尘埃数据集上的吞吐量是多少？",
+    "mode": "qa",
+    "paper_titles": [
+      "MF-GIA",
+      "SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation"
+    ],
+    "gold": [],
+    "expected": "abstain",
+    "annotation": "Unanswerable negative control; no fabricated gold."
+  }
+]

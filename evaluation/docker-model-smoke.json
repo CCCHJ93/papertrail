@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "reranker_model": "BAAI/bge-reranker-base",
+  "dimension": 384,
+  "embedding_scores": [
+    0.8850209712982178,
+    0.8162328004837036,
+    0.8213829398155212
+  ],
+  "rerank_scores": [
+    {
+      "id": "0",
+      "score": 0.14586389064788818
+    },
+    {
+      "id": "1",
+      "score": 3.731363176484592e-05
+    },
+    {
+      "id": "2",
+      "score": 3.7304558645701036e-05
+    }
+  ],
+  "long_page_chunks": 4,
+  "max_tokens_in_chunk": 389,
+  "seconds_including_first_load": 10.461337912000033,
+  "note": "Synthetic smoke test; does not establish academic benchmark accuracy."
+}

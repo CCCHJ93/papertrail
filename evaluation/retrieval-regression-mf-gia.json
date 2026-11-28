@@ -1,0 +1,66 @@
+{
+  "limitations": [
+    {
+      "page": 10,
+      "score": 0.7215045094490051,
+      "future_directions": true
+    },
+    {
+      "page": 10,
+      "score": 0.21516308188438416,
+      "future_directions": true
+    },
+    {
+      "page": 1,
+      "score": 0.08203214406967163,
+      "future_directions": false
+    },
+    {
+      "page": 9,
+      "score": 0.07445899397134781,
+      "future_directions": false
+    },
+    {
+      "page": 2,
+      "score": 0.07247356325387955,
+      "future_directions": false
+    },
+    {
+      "page": 9,
+      "score": 0.06085424870252609,
+      "future_directions": false
+    }
+  ],
+  "overview": [
+    {
+      "page": 1,
+      "score": 0.7324860692024231,
+      "text_preview": "Published as a conference paper at ICLR 2026\n\n\n                                   MODALITY-FREE GRAPH IN-CONTEXT ALIGNMENT\n\n\n                                     Wei Zhuo, Siqiang "
+    },
+    {
+      "page": 10,
+      "score": 0.10703948140144348,
+      "text_preview": "model to perform inference episodes (MF-\n                                GIA and Prodigy), and supervised pretraining with test-time proto-\n                                type con"
+    },
+    {
+      "page": 26,
+      "score": 0.10481591522693634,
+      "text_preview": "Published as a conference paper at ICLR 2026\n\n\n\n\n                                 or even unknown proprietary encoders, MF-GIA can seamlessly adapt to these features. The results\n "
+    },
+    {
+      "page": 1,
+      "score": 0.0867491066455841,
+      "text_preview": "capabilities.  At inference, MF-GIA performs parameter-update-free\n                                               adaptation using only a few-shot support set to trigger cross-doma"
+    },
+    {
+      "page": 10,
+      "score": 0.08672483265399933,
+      "text_preview": "unseen domains, with seamless transfer to new tasks.\n\n\n                                Future Directions.    Beyond our current design, MF-GIA opens up several promising avenues fo"
+    },
+    {
+      "page": 9,
+      "score": 0.07745958864688873,
+      "text_preview": ".38±2.39     36.03±2.11     32.10±1.797.42±1.44       7.98±1.51       8.66±1.60–                   –                   ––                   –                  ––                  –"
+    }
+  ]
+}

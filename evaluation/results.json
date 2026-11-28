@@ -1,0 +1,216 @@
+{
+  "unit": "paper_title + physical_pdf_page",
+  "top_k": 6,
+  "embedding_backend": "hash",
+  "rerank_backend": "overlap",
+  "warning": "合成示例仅验证评测流程；页级召回不等于片段相关性、回答正确率或引用支持率。",
+  "runs": [
+    {
+      "mode": "vector",
+      "rerank": false,
+      "cases": [
+        {
+          "question": "检索增强生成如何利用外部知识辅助回答问题？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "seconds": 0.37209639999855426,
+          "hits": [
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            },
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "question": "BM25 和向量检索通过 RRF 如何融合排名？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "seconds": 0.0034209999976155814,
+          "hits": [
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            },
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "question": "科研文献系统有哪些局限和评测要求？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "seconds": 0.003079599999182392,
+          "hits": [
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            },
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "mean_recall_at_k": 1.0,
+      "mrr": 1.0,
+      "mean_seconds": 0.12619899999845074
+    },
+    {
+      "mode": "hybrid",
+      "rerank": false,
+      "cases": [
+        {
+          "question": "检索增强生成如何利用外部知识辅助回答问题？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "seconds": 0.0034150000028603245,
+          "hits": [
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            },
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "question": "BM25 和向量检索通过 RRF 如何融合排名？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "seconds": 0.0032952000001387205,
+          "hits": [
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            },
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "question": "科研文献系统有哪些局限和评测要求？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "seconds": 0.0028950999985681847,
+          "hits": [
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            },
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "mean_recall_at_k": 1.0,
+      "mrr": 0.8333333333333334,
+      "mean_seconds": 0.0032017666671890765
+    },
+    {
+      "mode": "hybrid",
+      "rerank": true,
+      "cases": [
+        {
+          "question": "检索增强生成如何利用外部知识辅助回答问题？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "seconds": 0.004475800000363961,
+          "hits": [
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            },
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "question": "BM25 和向量检索通过 RRF 如何融合排名？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "seconds": 0.004676299999118783,
+          "hits": [
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            },
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "question": "科研文献系统有哪些局限和评测要求？",
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "seconds": 0.004119500001252163,
+          "hits": [
+            {
+              "id": "8acba433884f4f5fbc6ab02a6b71c6b0",
+              "paper_id": "a8e6101d0dd0423aaf76b0e23e9669e6",
+              "title": "示例-A-检索增强生成",
+              "page": 1
+            },
+            {
+              "id": "5b0b2004662a44bfb456dad6e2717c0d",
+              "paper_id": "ef8f574369ab42e697fa5d6a5e90d56f",
+              "title": "示例-B-混合检索",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "mean_recall_at_k": 1.0,
+      "mrr": 1.0,
+      "mean_seconds": 0.0044238666669116355
+    }
+  ]
+}

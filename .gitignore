@@ -1,0 +1,16 @@
+.venv/
+.env
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+server.pid
+.test-run-*/
+models/
+installers/
+model-cache/
+evaluation/test-runs/
+evaluation/*-run*/
+evaluation/workflow-fixture/
+evaluation/pytest-*/

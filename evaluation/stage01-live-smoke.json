@@ -1,0 +1,9 @@
+{
+  "active_papers": 3,
+  "chunks": 573,
+  "max_embedding_input_tokens": 426,
+  "over_512": 0,
+  "context_endpoint_chunks": 3,
+  "context_characters": 447,
+  "all_context_same_paper": true
+}

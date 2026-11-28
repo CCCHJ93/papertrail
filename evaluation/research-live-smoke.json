@@ -1,0 +1,20 @@
+{
+  "health": "ok",
+  "features": [
+    "research",
+    "reports",
+    "verification",
+    "durable_jobs",
+    "document_versions"
+  ],
+  "run_id": "a100af01ae274c9399041a24f3c7010e",
+  "status": "done",
+  "claims": 1,
+  "citations": 6,
+  "tool_calls": 2,
+  "model_calls": 0,
+  "events": 9,
+  "export_characters": 2423,
+  "needs_review": false,
+  "note": "真实本地文献与后台worker验收；生成模型调用预算为0，未向生成API发送原文。"
+}

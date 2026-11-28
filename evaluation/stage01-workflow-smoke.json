@@ -1,0 +1,422 @@
+{
+  "snapshot": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "pypdf": "6.20.0",
+      "numpy": "2.5.4",
+      "faiss-cpu": "1.15.1",
+      "rank-bm25": "0.2.2",
+      "langgraph": "1.2.14",
+      "sentence-transformers": "5.7.0"
+    },
+    "config": {
+      "llm_mode": "demo",
+      "llm_model": "deepseek-flash",
+      "llm_max_tokens": "4096",
+      "llm_thinking": "disabled",
+      "embedding_backend": "hash",
+      "local_embedding_model": "./models/multilingual-e5-small",
+      "embedding_model": "YOUR-EMBEDDING-MODEL",
+      "rerank_backend": "overlap",
+      "local_rerank_model": "./models/bge-reranker-base",
+      "rerank_model": "YOUR-RERANK-MODEL",
+      "chunk_tokens": "384",
+      "chunk_token_overlap": "64",
+      "chunk_size": "1800",
+      "chunk_overlap": "240"
+    },
+    "source_sha256": {
+      "app/agent.py": "f11544c42416ef681f3f51254d07f07aa8b3533e7a76771208f18e0a9fac3383",
+      "app/library.py": "8a7df4f69bbbb660b0d72db4fe60bd8f1dc9c4d4559d27a1efff1c0fc16d6a09",
+      "app/models.py": "d7620573ff1ced36fa6677c7a98d5bde81b465cfe7f439f0fc297a25669658da",
+      "app/parsing.py": "78485767df759086c156ac1f4d4d915c97f840738b3bc7334bd048cf7707558b"
+    },
+    "cases_sha256": "1f5b34fb0131f5e6a03994bb2a264d1c4fd174382a734758e6fd96c9eca28518"
+  },
+  "generation_enabled": false,
+  "warning": "功能运行不等于回答正确；人工字段必须独立标注。",
+  "cases": [
+    {
+      "id": "synthetic-qa",
+      "question": "Graph alignment uses what?",
+      "mode": "qa",
+      "expected": null,
+      "seconds": 0.4246346999971138,
+      "response": {
+        "answer": "【演示模式：以下为检索原文摘录，尚未调用大模型进行总结或对比】\n\n[1] Fixture-A · 第 1 页\n# Method\nGraph alignment uses shared node embeddings.",
+        "citations": [
+          {
+            "id": "473553a4c2cbbeb48f39219f03677de52074a8e3bc78ccedb0195f0d1b87f432",
+            "paper_id": "ab82b39d5a8340e089c37f34428996a2",
+            "page": 1,
+            "text": "# Method\nGraph alignment uses shared node embeddings.",
+            "metadata": {
+              "section_path": "Method",
+              "content_type": "body",
+              "block_order": 0,
+              "document_version_id": "7c980377e3dad4d2d9ccd142c7070a06129734a7237a747cfc34347930d92868",
+              "parser_version": "structure-v1",
+              "page_start": 1,
+              "page_end": 1,
+              "source_start": 0,
+              "source_end": 53,
+              "section_id": "76d7173a6949b9f0d06946d4",
+              "chunk_order": 0,
+              "locator_exact": true
+            },
+            "title": "Fixture-A",
+            "score": 0.03278688524590164,
+            "rerank_score": 0.75,
+            "label": 1
+          }
+        ],
+        "warnings": [],
+        "trace": [
+          {
+            "node": "plan",
+            "message": "工具：qa；限定文献：1",
+            "seconds": 0.0015794999999343418
+          },
+          {
+            "node": "retrieve",
+            "message": "第 1 次检索，获得 1 个证据片段",
+            "seconds": 0.4173348000003898
+          },
+          {
+            "node": "check",
+            "message": "已找到候选证据（内容支持程度仍需核验）",
+            "seconds": 4.2000028770416975e-06
+          },
+          {
+            "node": "generate",
+            "message": "返回证据摘录（未调用大模型）",
+            "seconds": 5.800000508315861e-06
+          },
+          {
+            "node": "validate",
+            "message": "校验了 1 个引用编号；未自动验证事实支持关系",
+            "seconds": 6.319999738479964e-05
+          }
+        ],
+        "status": "ready",
+        "paper_ids": [
+          "ab82b39d5a8340e089c37f34428996a2"
+        ],
+        "mode": "qa",
+        "llm_mode": "demo",
+        "embedding_backend": "hash",
+        "rerank_backend": "overlap",
+        "pipeline_version": "structure-v1",
+        "retrieval_config": {
+          "rrf_k": 60,
+          "candidate_k": 20,
+          "qa_seed_k": 6,
+          "compare_seed_k_per_paper": 3,
+          "context_char_budget": 18000
+        },
+        "llm_usage": []
+      },
+      "manual": {
+        "answer_correct": null,
+        "claim_support_rate": null,
+        "unnecessary_abstention": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "synthetic-compare",
+      "question": "Compare graph alignment methods",
+      "mode": "compare",
+      "expected": null,
+      "seconds": 0.011365000002115266,
+      "response": {
+        "answer": "【演示模式：以下为检索原文摘录，尚未调用大模型进行总结或对比】\n\n[1] Fixture-A · 第 1 页\n# Method\nGraph alignment uses shared node embeddings.\n\n[2] Fixture-B · 第 1 页\n# Method\nGraph alignment uses domain prompts.",
+        "citations": [
+          {
+            "id": "473553a4c2cbbeb48f39219f03677de52074a8e3bc78ccedb0195f0d1b87f432",
+            "paper_id": "ab82b39d5a8340e089c37f34428996a2",
+            "page": 1,
+            "text": "# Method\nGraph alignment uses shared node embeddings.",
+            "metadata": {
+              "section_path": "Method",
+              "content_type": "body",
+              "block_order": 0,
+              "document_version_id": "7c980377e3dad4d2d9ccd142c7070a06129734a7237a747cfc34347930d92868",
+              "parser_version": "structure-v1",
+              "page_start": 1,
+              "page_end": 1,
+              "source_start": 0,
+              "source_end": 53,
+              "section_id": "76d7173a6949b9f0d06946d4",
+              "chunk_order": 0,
+              "locator_exact": true
+            },
+            "title": "Fixture-A",
+            "score": 0.03278688524590164,
+            "rerank_score": 0.5,
+            "label": 1
+          },
+          {
+            "id": "0f8d67ae03861c2b6bf903bde8249bf4f9c36a733258dda49f0e28ad0a2222a7",
+            "paper_id": "6834df75fe994c4998cffc9cd73ea905",
+            "page": 1,
+            "text": "# Method\nGraph alignment uses domain prompts.",
+            "metadata": {
+              "section_path": "Method",
+              "content_type": "body",
+              "block_order": 0,
+              "document_version_id": "d713cf426cbd2c48830f0c7f2c604cd51f52335cf0b480e4f165540df0a6494f",
+              "parser_version": "structure-v1",
+              "page_start": 1,
+              "page_end": 1,
+              "source_start": 0,
+              "source_end": 45,
+              "section_id": "9a02e43e26986960b72412a1",
+              "chunk_order": 0,
+              "locator_exact": true
+            },
+            "title": "Fixture-B",
+            "score": 0.03278688524590164,
+            "rerank_score": 0.5,
+            "label": 2
+          }
+        ],
+        "warnings": [],
+        "trace": [
+          {
+            "node": "plan",
+            "message": "工具：compare；限定文献：2",
+            "seconds": 0.00159200000052806
+          },
+          {
+            "node": "retrieve",
+            "message": "第 1 次检索，获得 2 个证据片段",
+            "seconds": 0.008037099996727193
+          },
+          {
+            "node": "check",
+            "message": "已找到候选证据（内容支持程度仍需核验）",
+            "seconds": 5.299996701069176e-06
+          },
+          {
+            "node": "generate",
+            "message": "返回证据摘录（未调用大模型）",
+            "seconds": 6.599999323952943e-06
+          },
+          {
+            "node": "validate",
+            "message": "校验了 2 个引用编号；未自动验证事实支持关系",
+            "seconds": 1.330000304733403e-05
+          }
+        ],
+        "status": "ready",
+        "paper_ids": [
+          "ab82b39d5a8340e089c37f34428996a2",
+          "6834df75fe994c4998cffc9cd73ea905"
+        ],
+        "mode": "compare",
+        "llm_mode": "demo",
+        "embedding_backend": "hash",
+        "rerank_backend": "overlap",
+        "pipeline_version": "structure-v1",
+        "retrieval_config": {
+          "rrf_k": 60,
+          "candidate_k": 20,
+          "qa_seed_k": 6,
+          "compare_seed_k_per_paper": 3,
+          "context_char_budget": 18000
+        },
+        "llm_usage": []
+      },
+      "manual": {
+        "answer_correct": null,
+        "claim_support_rate": null,
+        "unnecessary_abstention": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "synthetic-search",
+      "question": "domain prompts",
+      "mode": "search",
+      "expected": null,
+      "seconds": 0.007621999997354578,
+      "response": {
+        "answer": "知识库检索结果：\n\n[1] Fixture-B，第 1 页\n# Method\nGraph alignment uses domain prompts.\n\n[2] Fixture-B，第 1 页\n# Limitations\nThe method requires domain-specific feature preprocessing.",
+        "citations": [
+          {
+            "id": "0f8d67ae03861c2b6bf903bde8249bf4f9c36a733258dda49f0e28ad0a2222a7",
+            "paper_id": "6834df75fe994c4998cffc9cd73ea905",
+            "page": 1,
+            "text": "# Method\nGraph alignment uses domain prompts.",
+            "metadata": {
+              "section_path": "Method",
+              "content_type": "body",
+              "block_order": 0,
+              "document_version_id": "d713cf426cbd2c48830f0c7f2c604cd51f52335cf0b480e4f165540df0a6494f",
+              "parser_version": "structure-v1",
+              "page_start": 1,
+              "page_end": 1,
+              "source_start": 0,
+              "source_end": 45,
+              "section_id": "9a02e43e26986960b72412a1",
+              "chunk_order": 0,
+              "locator_exact": true
+            },
+            "title": "Fixture-B",
+            "score": 0.03252247488101534,
+            "rerank_score": 1.0,
+            "label": 1
+          },
+          {
+            "id": "86a8e31ff1166edfeb4bf8b8bf9516b8e887de7b755c04b24af1e5f32d6fef06",
+            "paper_id": "6834df75fe994c4998cffc9cd73ea905",
+            "page": 1,
+            "text": "# Limitations\nThe method requires domain-specific feature preprocessing.",
+            "metadata": {
+              "section_path": "Limitations",
+              "content_type": "body",
+              "block_order": 1,
+              "document_version_id": "d713cf426cbd2c48830f0c7f2c604cd51f52335cf0b480e4f165540df0a6494f",
+              "parser_version": "structure-v1",
+              "page_start": 1,
+              "page_end": 1,
+              "source_start": 47,
+              "source_end": 119,
+              "section_id": "405ee7fbfbdcae917926dbf3",
+              "chunk_order": 1,
+              "locator_exact": true
+            },
+            "title": "Fixture-B",
+            "score": 0.03252247488101534,
+            "rerank_score": 0.5,
+            "label": 2
+          }
+        ],
+        "warnings": [],
+        "trace": [
+          {
+            "node": "plan",
+            "message": "工具：search；限定文献：1",
+            "seconds": 0.0012713999967672862
+          },
+          {
+            "node": "retrieve",
+            "message": "第 1 次检索，获得 2 个证据片段",
+            "seconds": 0.004631399999198038
+          },
+          {
+            "node": "check",
+            "message": "已找到候选证据（内容支持程度仍需核验）",
+            "seconds": 1.0700001439545304e-05
+          },
+          {
+            "node": "generate",
+            "message": "返回证据摘录（未调用大模型）",
+            "seconds": 1.2600001355167478e-05
+          },
+          {
+            "node": "validate",
+            "message": "校验了 2 个引用编号；未自动验证事实支持关系",
+            "seconds": 1.4299999747890979e-05
+          }
+        ],
+        "status": "ready",
+        "paper_ids": [
+          "6834df75fe994c4998cffc9cd73ea905"
+        ],
+        "mode": "search",
+        "llm_mode": "demo",
+        "embedding_backend": "hash",
+        "rerank_backend": "overlap",
+        "pipeline_version": "structure-v1",
+        "retrieval_config": {
+          "rrf_k": 60,
+          "candidate_k": 20,
+          "qa_seed_k": 6,
+          "compare_seed_k_per_paper": 3,
+          "context_char_budget": 18000
+        },
+        "llm_usage": []
+      },
+      "manual": {
+        "answer_correct": null,
+        "claim_support_rate": null,
+        "unnecessary_abstention": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "synthetic-negative",
+      "question": "zzzxxyquantumfoo",
+      "mode": "qa",
+      "expected": "abstain",
+      "seconds": 0.007170500000938773,
+      "response": {
+        "answer": "当前知识库中没有找到足够证据，无法可靠回答。请补充论文、调整问题或检查所选文献。",
+        "citations": [],
+        "warnings": [],
+        "trace": [
+          {
+            "node": "plan",
+            "message": "工具：qa；限定文献：1",
+            "seconds": 0.0014581000032194424
+          },
+          {
+            "node": "retrieve",
+            "message": "第 1 次检索，获得 0 个证据片段",
+            "seconds": 0.0018343000010645483
+          },
+          {
+            "node": "check",
+            "message": "证据不足，补充检索一次",
+            "seconds": 5.800000508315861e-06
+          },
+          {
+            "node": "retrieve",
+            "message": "第 2 次检索，获得 0 个证据片段",
+            "seconds": 0.0015220999994198792
+          },
+          {
+            "node": "check",
+            "message": "证据不足，停止生成结论",
+            "seconds": 2.6999987312592566e-06
+          },
+          {
+            "node": "generate",
+            "message": "返回证据摘录（未调用大模型）",
+            "seconds": 1.6999983927235007e-06
+          },
+          {
+            "node": "validate",
+            "message": "校验了 0 个引用编号；未自动验证事实支持关系",
+            "seconds": 5.599998985417187e-06
+          }
+        ],
+        "status": "insufficient",
+        "paper_ids": [
+          "ab82b39d5a8340e089c37f34428996a2"
+        ],
+        "mode": "qa",
+        "llm_mode": "demo",
+        "embedding_backend": "hash",
+        "rerank_backend": "overlap",
+        "pipeline_version": "structure-v1",
+        "retrieval_config": {
+          "rrf_k": 60,
+          "candidate_k": 20,
+          "qa_seed_k": 6,
+          "compare_seed_k_per_paper": 3,
+          "context_char_budget": 18000
+        },
+        "llm_usage": []
+      },
+      "manual": {
+        "answer_correct": null,
+        "claim_support_rate": null,
+        "unnecessary_abstention": null,
+        "notes": ""
+      }
+    }
+  ]
+}

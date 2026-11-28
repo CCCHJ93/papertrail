@@ -1,0 +1,79 @@
+{
+  "scope": "Stage 0/1; local retrieval only; development set, not held-out answer accuracy",
+  "cases": 21,
+  "labeled_cases": 20,
+  "documents": 3,
+  "tests_passed": 40,
+  "baseline": {
+    "name": "baseline",
+    "build_seconds": 36.40432049999799,
+    "chunks": 256,
+    "recall_at_k": 0.6,
+    "mrr": 0.47000000000000003,
+    "mean_seconds": 7.949864547618788
+  },
+  "structured": {
+    "name": "structured",
+    "build_seconds": 37.584554600001866,
+    "chunks": 573,
+    "recall_at_k": 0.6,
+    "mrr": 0.44333333333333336,
+    "mean_seconds": 6.68644617142785,
+    "cold_index_seconds": 0.5524891999993997,
+    "warm_index_seconds": 0.0017305000001215376
+  },
+  "recovered_cases": [
+    {
+      "id": "real-03",
+      "question": "MF-GIA 如何进行 feature alignment？",
+      "before": 0.0,
+      "after": 1.0
+    },
+    {
+      "id": "real-04",
+      "question": "MF-GIA 如何进行 label alignment？",
+      "before": 0.0,
+      "after": 1.0
+    },
+    {
+      "id": "real-08",
+      "question": "SAMGPT 跨域适配中的 dual prompts 是什么？",
+      "before": 0.0,
+      "after": 1.0
+    }
+  ],
+  "lost_cases": [
+    {
+      "id": "real-12",
+      "question": "SAMGPT 如何做 ablation studies？",
+      "before": 1.0,
+      "after": 0.0
+    },
+    {
+      "id": "real-13",
+      "question": "One for All 如何用文本统一图数据？",
+      "before": 1.0,
+      "after": 0.0
+    },
+    {
+      "id": "real-16",
+      "question": "OFA 收集了哪些数据集？",
+      "before": 1.0,
+      "after": 0.0
+    }
+  ],
+  "known_failures": [
+    "Broad compare still retrieves without aspect decomposition; both compare gold-page cases missed.",
+    "Page-level labels omit alternative relevant pages; no independent reviewer or held-out documents.",
+    "MRR decreased; do not claim an overall quality improvement."
+  ],
+  "live_smoke": {
+    "active_papers": 3,
+    "chunks": 573,
+    "max_embedding_input_tokens": 426,
+    "over_512": 0,
+    "context_endpoint_chunks": 3,
+    "context_characters": 447,
+    "all_context_same_paper": true
+  }
+}

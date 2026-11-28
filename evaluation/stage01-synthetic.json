@@ -1,0 +1,46 @@
+[
+  {
+    "id": "synthetic-qa",
+    "question": "Graph alignment uses what?",
+    "mode": "qa",
+    "paper_titles": [
+      "Fixture-A"
+    ],
+    "gold": [
+      {
+        "title": "Fixture-A",
+        "page": 1,
+        "text": "shared node embeddings"
+      }
+    ]
+  },
+  {
+    "id": "synthetic-compare",
+    "question": "Compare graph alignment methods",
+    "mode": "compare",
+    "paper_titles": [
+      "Fixture-A",
+      "Fixture-B"
+    ],
+    "gold": []
+  },
+  {
+    "id": "synthetic-search",
+    "question": "domain prompts",
+    "mode": "search",
+    "paper_titles": [
+      "Fixture-B"
+    ],
+    "gold": []
+  },
+  {
+    "id": "synthetic-negative",
+    "question": "zzzxxyquantumfoo",
+    "mode": "qa",
+    "paper_titles": [
+      "Fixture-A"
+    ],
+    "gold": [],
+    "expected": "abstain"
+  }
+]
